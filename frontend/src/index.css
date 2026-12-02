@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-workspace-sage: #f2f6f2;
+  --color-workspace-mint: #e3eee6;
+  --color-workspace-border: #cbdccd;
+  --color-workspace-forest: #2f654c;
+  --color-workspace-forest-deep: #254f3c;
+}
